@@ -4,7 +4,7 @@
 
 **A personal playground of modern frontend animations, scroll choreography, and micro-interactions.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_VERCEL_URL.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nextjs-ui-lab.vercel.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-App%20Router-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Motion](https://img.shields.io/badge/Motion-Animations-FF0080?style=for-the-badge)](https://motion.dev/)
@@ -16,7 +16,7 @@
 ## 🚀 Live Preview
 
 Explore all animated experiments in one unified app:
-**[https://nextjs-ui-lab.vercel.app/](https://YOUR_VERCEL_URL.vercel.app)**
+**[https://nextjs-ui-lab.vercel.app/](https://nextjs-ui-lab.vercel.app/)**
 
 ---
 
@@ -53,3 +53,26 @@ nextjs-ui-lab/
             ├── aman-hero/
             ├── tilt-card/
             └── marquee/
+```
+
+---
+
+## 🛠️ Run Locally
+
+```bash
+git clone [https://github.com/Aman-Dev101/nextjs-ui-lab.git](https://github.com/Aman-Dev101/nextjs-ui-lab.git)
+cd nextjs-ui-lab
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000` in your browser.
+
+---
+
+## 👤 Author
+
+**Aman Mishra**  
+GitHub: [@Aman-SDev101](https://github.com/Aman-Dev101)
+
+> *Every push to `main` automatically deploys to Vercel.*
