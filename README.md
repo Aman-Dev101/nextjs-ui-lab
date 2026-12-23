@@ -73,6 +73,6 @@ Open `http://localhost:3000` in your browser.
 ## 👤 Author
 
 **Aman Mishra**  
-GitHub: [@Aman-SDev101](https://github.com/Aman-Dev101)
+GitHub: [@Aman-Dev101](https://github.com/Aman-Dev101)
 
 > *Every push to `main` automatically deploys to Vercel.*
